@@ -4,4 +4,4 @@ Welcome to the group43 wiki!
 # Stakeholder Register
 [https://github.com/904089559/group43/blob/master/1.pdf](https://github.com/904089559/group43/blob/master/1.pdf)
 # persona template
-[persona template](file:///Users/kanaroro/Desktop/1%20(2).html)
+[https://github.com/904089559/group43/blob/master/2.pdf](https://github.com/904089559/group43/blob/master/2.pdf)
