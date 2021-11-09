@@ -5,3 +5,8 @@ Welcome to the group43 wiki!
 [https://github.com/904089559/group43/blob/master/1.pdf](https://github.com/904089559/group43/blob/master/1.pdf)
 # persona template
 [https://github.com/904089559/group43/blob/master/2.pdf](https://github.com/904089559/group43/blob/master/2.pdf)
+# risk_register
+[https://github.com/904089559/group43/blob/master/risk_register.docx]
+(https://github.com/904089559/group43/blob/master/risk_register.docx)
+# agile gantt chart
+[https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx](https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx)
