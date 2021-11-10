@@ -42,3 +42,6 @@ https://github.com/904089559/group43
 
 # user acceptance tests
 [https://github.com/904089559/group43/blob/master/User%20Acceptance%20Tests%20(1).xlsx](https://github.com/904089559/group43/blob/master/User%20Acceptance%20Tests%20(1).xlsx)
+
+# Github board
+[Github board](https://github.com/904089559/group43/projects/1)
