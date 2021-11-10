@@ -1,14 +1,31 @@
 Welcome to the group43 wiki!
-# user acceptance tests
-[https://github.com/904089559/group43/blob/master/User%20Acceptance%20Tests%20(1).xlsx](https://github.com/904089559/group43/blob/master/User%20Acceptance%20Tests%20(1).xlsx)
+
+# Introduction
+This is our agile project
+
+1. kendall
+2. valentina
+3. phoebe
+4. elaine
+
 # Stakeholder Register
 [https://github.com/904089559/group43/blob/master/1.pdf](https://github.com/904089559/group43/blob/master/1.pdf)
+
 # persona template
 [https://github.com/904089559/group43/blob/master/2.pdf](https://github.com/904089559/group43/blob/master/2.pdf)
+
+# Resource Requirement List
+[https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html](https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html)
+
 # risk_register
 [https://github.com/904089559/group43/blob/master/risk_register.docx]
 (https://github.com/904089559/group43/blob/master/risk_register.docx)
+
+# Meeting report
+
+
 # agile gantt chart
 [https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx](https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx)
-# resource needs
-[https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html](https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html)
+
+# user acceptance tests
+[https://github.com/904089559/group43/blob/master/User%20Acceptance%20Tests%20(1).xlsx](https://github.com/904089559/group43/blob/master/User%20Acceptance%20Tests%20(1).xlsx)
