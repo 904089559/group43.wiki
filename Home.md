@@ -35,6 +35,7 @@ The team repo
 # Meeting report
 [week1](https://github.com/904089559/group43/blob/master/Group%2043%20Meeting%20Report%20template%20%20iteration1.docx)
 [week2](https://github.com/904089559/group43/blob/master/Group%20Meeting%20Report%20template%202(1).docx)
+[week3](https://github.com/904089559/group43/blob/master/Group%20Meeting%20Report%20template%20(1)(1).docx)
 
 # agile gantt chart
 [agile gantt chart](https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx)
