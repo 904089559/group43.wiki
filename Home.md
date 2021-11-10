@@ -18,10 +18,10 @@ therefore could not be written in a text file.
 Our discussions and write-up throughout the project can be found in the team repository.
 
 The team repo
-https://github.com/904089559/group43
+[team repo](https://github.com/904089559/group43)
 
 # Stakeholder Register
-[https://github.com/904089559/group43/blob/master/1.pdf](https://github.com/904089559/group43/blob/master/1.pdf)
+[Stakeholder Register](https://github.com/904089559/group43/blob/master/1.pdf)
 
 # persona template
 [https://github.com/904089559/group43/blob/master/2.pdf](https://github.com/904089559/group43/blob/master/2.pdf)
@@ -30,8 +30,7 @@ https://github.com/904089559/group43
 [Resource Requirement List](https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html)
 
 # risk_register
-[risk_register]
-(https://github.com/904089559/group43/blob/master/risk_register.docx)
+[risk_register](https://github.com/904089559/group43/blob/master/risk_register.docx)
 
 # Meeting report
 [week1](https://github.com/904089559/group43/blob/master/Group%2043%20Meeting%20Report%20template%20%20iteration1.docx)
