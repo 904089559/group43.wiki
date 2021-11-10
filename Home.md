@@ -1,12 +1,24 @@
 Welcome to the group43 wiki!
 
 # Introduction
-This is our agile project
+This is our agile project.
+The four members of our group helped and learned from each other and finished the project together.
 
 1. kendall
 2. valentina
 3. phoebe
 4. elaine
+
+All uploads are on the master branch,it includes the following:
+* Gant chart -The Gant chart was uploaded as an excel file because it contains excel formulas
+therefore could not be written in a text file.
+* Webpages
+* Images
+
+Our discussions and write-up throughout the project can be found in the team repository.
+
+The team repo
+https://github.com/904089559/group43
 
 # Stakeholder Register
 [https://github.com/904089559/group43/blob/master/1.pdf](https://github.com/904089559/group43/blob/master/1.pdf)
