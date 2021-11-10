@@ -10,3 +10,5 @@ Welcome to the group43 wiki!
 (https://github.com/904089559/group43/blob/master/risk_register.docx)
 # agile gantt chart
 [https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx](https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx)
+# resource needs
+[https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html](https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html)
