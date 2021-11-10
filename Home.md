@@ -24,7 +24,7 @@ The team repo
 [Stakeholder Register](https://github.com/904089559/group43/blob/master/1.pdf)
 
 # persona template
-[https://github.com/904089559/group43/blob/master/2.pdf](https://github.com/904089559/group43/blob/master/2.pdf)
+[persona template](https://github.com/904089559/group43/blob/master/2.pdf)
 
 # Resource Requirement List
 [Resource Requirement List](https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html)
