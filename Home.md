@@ -35,7 +35,7 @@ https://github.com/904089559/group43
 
 # Meeting report
 [https://github.com/904089559/group43/blob/master/Group%2043%20Meeting%20Report%20template%20%20iteration1.docx](https://github.com/904089559/group43/blob/master/Group%2043%20Meeting%20Report%20template%20%20iteration1.docx)
-[https://github.com/904089559/group43/blob/master/Group%20Meeting%20Report%20template%202.docx](https://github.com/904089559/group43/blob/master/Group%20Meeting%20Report%20template%202.docx)
+[https://github.com/904089559/group43/blob/master/Group%20Meeting%20Report%20template%202(1).docx](https://github.com/904089559/group43/blob/master/Group%20Meeting%20Report%20template%202(1).docx)
 
 # agile gantt chart
 [https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx](https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx)
