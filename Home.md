@@ -27,21 +27,21 @@ https://github.com/904089559/group43
 [https://github.com/904089559/group43/blob/master/2.pdf](https://github.com/904089559/group43/blob/master/2.pdf)
 
 # Resource Requirement List
-[https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html](https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html)
+[Resource Requirement List](https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html)
 
 # risk_register
-[https://github.com/904089559/group43/blob/master/risk_register.docx]
+[risk_register]
 (https://github.com/904089559/group43/blob/master/risk_register.docx)
 
 # Meeting report
-[https://github.com/904089559/group43/blob/master/Group%2043%20Meeting%20Report%20template%20%20iteration1.docx](https://github.com/904089559/group43/blob/master/Group%2043%20Meeting%20Report%20template%20%20iteration1.docx)
-[https://github.com/904089559/group43/blob/master/Group%20Meeting%20Report%20template%202(1).docx](https://github.com/904089559/group43/blob/master/Group%20Meeting%20Report%20template%202(1).docx)
+[week1](https://github.com/904089559/group43/blob/master/Group%2043%20Meeting%20Report%20template%20%20iteration1.docx)
+[week2](https://github.com/904089559/group43/blob/master/Group%20Meeting%20Report%20template%202(1).docx)
 
 # agile gantt chart
-[https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx](https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx)
+[agile gantt chart](https://github.com/904089559/group43/blob/master/Agile%20Gantt%20chart.xlsx)
 
 # user acceptance tests
-[https://github.com/904089559/group43/blob/master/User%20Acceptance%20Tests%20(1).xlsx](https://github.com/904089559/group43/blob/master/User%20Acceptance%20Tests%20(1).xlsx)
+[user acceptance tests](https://github.com/904089559/group43/blob/master/User%20Acceptance%20Tests%20(1).xlsx)
 
 # Github board
 [Github board](https://github.com/904089559/group43/projects/1)
