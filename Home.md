@@ -4,10 +4,10 @@ Welcome to the group43 wiki!
 This is our agile project.
 The four members of our group helped and learned from each other and finished the project together.
 
-1. kendall
-2. valentina
-3. phoebe
-4. elaine
+1. kendall(Mengdie Cao)
+2. valentina(Yixing Wan)
+3. phoebe(Bin Guan)
+4. elaine(Yining Xu)
 
 All uploads are on the master branch,it includes the following:
 * Gant chart -The Gant chart was uploaded as an excel file because it contains excel formulas
