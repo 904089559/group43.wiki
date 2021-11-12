@@ -21,7 +21,7 @@ The team repo
 [team repo](https://github.com/904089559/group43)
 
 # Stakeholder Register
-[Stakeholder Register](https://github.com/904089559/group43/blob/master/1.pdf)
+[Stakeholder Register](https://github.com/904089559/group43/blob/master/staker%20register.pdf)
 
 # persona template
 [persona template](https://github.com/904089559/group43/blob/master/2.pdf)
