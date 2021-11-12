@@ -27,7 +27,7 @@ The team repo
 [persona template](https://github.com/904089559/group43/blob/master/persona3.pdf)
 
 # Resource Requirement List
-[Resource Requirement List](https://github.com/904089559/group43/blob/master/resource%20needs%20(1).html)
+[Resource Requirement List](https://github.com/904089559/group43/blob/master/resource%20needs.pdf)
 
 # risk_register
 [risk_register](https://github.com/904089559/group43/blob/master/risk_register.docx)
